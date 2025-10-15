@@ -1,0 +1,18 @@
+body {
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* HERO */
+.hero {
+  background-image: url("https://images.pexels.com/photos/3826674/pexels-photo-3826674.jpeg");
+  background-size: cover;
+  background-position: center;
+  min-height: 500px;
+}
+
+/* Productos hover */
+.producto:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
